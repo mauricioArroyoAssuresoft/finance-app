@@ -68,8 +68,4 @@ export function TransactionForm({ onAddTransaction }: TransactionFormProps) {
             </button>
         </form>
     )
-
-
-
-
 }

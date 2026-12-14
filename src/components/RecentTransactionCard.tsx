@@ -1,7 +1,12 @@
 import { Card, CardHeader } from "./Card";
 import { AmountBadge } from "./AmountBadge";
+import type { Transaction } from "../types/finance";
 
-export function RecentTransactionCard() {
+interface RecentTransactionCardProps {
+  transaction: Transaction;
+}
+
+export function RecentTransactionCard({ transaction }: RecentTransactionCardProps) {
   return (
     <Card>
       <CardHeader title="Groceries" subtitle="Dec 10 • Debit Card" />
